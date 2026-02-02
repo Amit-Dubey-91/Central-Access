@@ -1,0 +1,2762 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+    color: var(--white);
+}
+
+:root {
+    --white: #FFFFFF;
+    --green: #1FA149;
+    --grey: #272A2BB2;
+    --blue: #2E76B0;
+    --black: #272A2B;
+    --lightblack: #272A2B99;
+    --lightblue: #0866B2;
+    --greenwhite: #1FA1491A;
+    --lightblack: #272A2B99;
+    --bluewhite: #F5FBFF;
+    --whitegreenbgc: #1FA14933;
+    --bluefooter: #459ADE;
+}
+
+body {
+    font-family: Arial, Helvetica, Sans-Serif;
+}
+
+.announcementBar {
+    width: 100%;
+}
+
+.announcementContainer {
+    max-width: 1440px;
+    padding: 0 70px;
+    margin: 0 auto;
+    background-color: var(--blue);
+}
+
+.announcementContent ul {
+    display: flex;
+    justify-content: right;
+}
+
+.announcementContent ul li a {
+    margin: 10px 0px;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.16px;
+    font-weight: 500;
+    border-right: 1px solid var(--white);
+    padding-right: 18px;
+    padding-left: 13px;
+}
+
+.announcementContent ul li:last-child a {
+    border: none;
+}
+
+header {
+    width: 100%;
+}
+
+.headerContainer {
+    max-width: 1440px;
+    padding: 0px 70px;
+    margin: 0 auto;
+}
+
+.headerContent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.headerLogo {
+    padding-top: 20px;
+    padding-bottom: 16px;
+}
+
+.headerLogo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.navItems {
+    display: flex;
+    gap: 28px;
+    padding-top: 23px;
+    padding-bottom: 21px;
+}
+
+.navItems ul {
+    display: flex;
+}
+
+.navItems ul li {
+    padding: 19px 0px;
+    padding-left: 16.3px;
+    padding-right: 16px;
+}
+
+.navItems ul li a {
+    color: var(--black);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.12px;
+    word-spacing: 0px;
+}
+
+.navItems ul li a img {
+    margin-left: 6px;
+}
+
+.searchIcon {
+    padding-top: 16px;
+}
+
+.hamburgerIcon {
+    display: none;
+}
+
+.heroSection {
+    width: 100%;
+}
+
+.heroContainer {
+    max-width: 1440px;
+    padding: 0px clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+    background-image:
+        linear-gradient(270deg, rgba(255, 255, 255, 0) 20.63%, rgba(31, 161, 73, 0.9) 72.92%),
+        url("heroimg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.heroContent {
+    padding-top: clamp(20px, 4.16vw, 60px);
+    padding-bottom: clamp(20px, 8.33vw, 120px);
+    display: flex;
+    flex-direction: column;
+    gap: 33px;
+}
+
+.heroiconContainer {
+    max-width: 154px;
+    display: flex;
+    gap: 9.76px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.2) 0%, rgba(232, 231, 231, 0.2) 100%);
+    padding: 10px 20px;
+    border-radius: 25px;
+    align-items: center;
+}
+
+.heroiconText h3 {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.1px;
+    color: var(--white);
+}
+
+.heroTextContent {
+    max-width: clamp(350px, 42.22vw, 608px);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.heroHeading h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 121%;
+    letter-spacing: -0.1px;
+    color: var(--white);
+}
+
+.herotext p {
+    font-size: 20px;
+    line-height: 118%;
+    letter-spacing: 0.4px;
+    font-weight: 500;
+    color: var(--white);
+}
+
+.heroFormcontent {
+    max-width: 510px;
+    background-color: var(--white);
+    margin-top: 26px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+
+.heroformCaption h4 {
+    padding: 19px 19px 17px 19px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.4px;
+    color: var(--green);
+}
+
+.heroformItems form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.heroformItems .address {
+    max-width: 200px;
+    padding: 13px 24px;
+    border-radius: 8px;
+    background-color: #272A2B1A;
+}
+
+.heroformItems {
+    padding: 0px 20px 18px 20px;
+}
+
+.heroformItems .unit {
+    max-width: 100px;
+    padding: 13px 24px;
+    border-radius: 8px;
+    background-color: #272A2B1A;
+}
+
+.heroformItems .zipNumber {
+    max-width: 150px;
+    padding: 13px 24px;
+    border-radius: 8px;
+    background-color: #272A2B1A;
+}
+
+.heroformItems #serchmarket {
+    width: 200px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background-color: #272A2B1A;
+}
+
+.heroformItems .searchBtn {
+    width: 260px;
+    padding: 14px 20px;
+    color: var(--white);
+    background-color: var(--green);
+    border-top-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.offerSection {
+    width: 100%;
+}
+
+.offerContainer {
+    max-width: 1440px;
+    padding: 0px clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+    background-color: var(--blue);
+    overflow: hidden;
+}
+
+.offerContent {
+    display: flex;
+    justify-content: center;
+    color: var(--white);
+
+}
+
+.offerContent .offertimeBlock {
+    padding: 0px 31px;
+    display: flex;
+    gap: 10px;
+    border-right: 1px solid var(--white);
+    margin: 20px 0px 15px 0px;
+}
+
+.offertimeBlock .offerTime {
+    display: flex;
+    gap: 7px;
+}
+
+.offerContent .offerText {
+    padding: 0px 31px;
+    border-right: 1px solid var(--white);
+    margin: 20px 0px 15px 0px;
+
+}
+
+.offerContent .offerButton {
+    padding: 0px 31px;
+    display: flex;
+    gap: 10px;
+    border-right: 1px solid var(--white);
+    margin: 20px 0px 15px 0px;
+}
+
+.offerTime p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    word-spacing: 0.9px;
+}
+
+.offerText p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.06px;
+}
+
+.buttonText p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.offerContent .offerButton {
+    border: none;
+}
+
+.servicesSection {
+    width: 100%;
+}
+
+.serviceContainer {
+    max-width: 1440px;
+    padding: clamp(15px, 5.555vw, 80px) clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+}
+
+.servicesContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.servicesTextcontent {
+    width: 100%;
+    min-height: 447px;
+    background-image:
+        url("servicesbgi.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: color;
+    background-color: #1FA14933;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 47px 60px;
+    border-bottom-left-radius: 100px;
+    border-top-right-radius: 100px;
+    opacity: 60%;
+
+}
+
+.servicesHeading h2 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--black);
+}
+
+.servicesPara {
+    padding-top: 18.5px;
+    max-width: 720px;
+}
+
+.servicesPara p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.1px;
+    text-align: center;
+}
+
+.servicesLinks {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    width: 100%;
+    padding: 0px 60px;
+    /* position: absolute; */
+    /* top: 57.7%; */
+    margin-top: -189px;
+    align-items: flex-start;
+}
+
+.billPaymentService,
+.startService,
+.techSupport,
+.commercialPlans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--green);
+    gap: 13px;
+    border-radius: 20px;
+    transition: all 0.35s ease;
+    position: relative;
+
+}
+
+.billPaymentIcon img,
+.startServiceIcon img,
+.techSupportIcon img,
+.commercialPlansIcon img {
+    padding-top: 40px;
+}
+
+.billPaymentText p,
+.startServiceText p,
+.techSupportText p,
+.commercialPlansText p {
+    padding-bottom: 35px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: var(--white);
+}
+
+.billPaymentPara,
+.startServicePara,
+.techSupportPara,
+.commercialPlansPara,
+.billPaymentBtn,
+.startServiceBtn,
+.techSupportBtn,
+.commercialPlansBtn {
+    display: none;
+}
+
+.billPaymentService:hover,
+.startService:hover,
+.techSupport:hover,
+.commercialPlans:hover {
+    min-height: 368px;
+}
+
+.billPaymentService:hover .billPaymentBtn,
+.startService:hover .startServiceBtn,
+.techSupport:hover .techSupportBtn,
+.commercialPlans:hover .commercialPlansBtn {
+    display: block;
+}
+
+.billPaymentService:hover .billPaymentPara,
+.startService:hover .startServicePara,
+.techSupport:hover .techSupportPara,
+.commercialPlans:hover .commercialPlansPara {
+    display: block;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--white);
+    padding: 0px 30px;
+}
+
+.billPaymentBtn,
+.startServiceBtn,
+.techSupportBtn,
+.commercialPlansBtn {
+    position: absolute;
+    right: 0px;
+    bottom: -4px;
+    border: 1px solid var(--white);
+    border-radius: 10px;
+}
+
+.plansandPriceSection {
+    width: 100%;
+    margin-top: 53px;
+}
+
+.plansContainer {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: clamp(15px, 5.2083vw, 75px) clamp(15px, 4.861vw, 70px) clamp(15px, 5.4vw, 80px);
+    background-image:
+        url("speedandplanbgi.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: color;
+    background-color: #0866B2;
+    opacity: 70%;
+}
+
+.plansContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 44px;
+}
+
+.plansTextContent h2 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--white);
+}
+
+.planscards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.planscards1,
+.planscards2,
+.planscards3,
+.planscards4 {
+    background-color: var(--white);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    min-height: 497px;
+    border-radius: 10px;
+}
+
+.planCard1Details,
+.planCard2Details,
+.planCard3Details,
+.plan4CardDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.planCard1SpeedDetails,
+.planCard2SpeedDetails,
+.planCard3SpeedDetails,
+.planCard4SpeedDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.internetSpeed4,
+.internetSpeed1,
+.internetSpeed2,
+.internetSpeed3 {
+    background-color: #1FA1491A;
+    width: 100%;
+    min-height: 130px;
+    min-width: clamp(150px, 19.61805vw, 282.5px);
+    border-radius: 10px;
+}
+
+.internetSpeed1 p,
+.internetSpeed2 p,
+.internetSpeed3 p,
+.internetSpeed4 p {
+    padding: 28px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: var(--green);
+}
+
+.planPrice1,
+.planPrice2,
+.plan3Price,
+.planPrice4 {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    position: absolute;
+    top: 70px;
+}
+
+.planPricerate1 h3,
+.plan2Pricerate h3,
+.planPricerate3 h3,
+.plan4Pricerate h3 {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--green);
+}
+
+.planDuration1 p,
+.plan2Duration p,
+.planDuration3 p,
+.planDuration4 p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.planCard1summary,
+.plan2Cardsummary,
+.planCard3summary,
+.planCards4ummary {
+    margin-top: 70px;
+    padding: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.speedWithPlan1 p,
+.speedWithPlan2 p,
+.speedWithPlan3 p,
+.speedWithPlan4 p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.4px;
+    text-align: center;
+    color: var(--black);
+}
+
+.speed1Details,
+.speedDetails2,
+.speedDetails3,
+.speedDetails4 {
+    width: 102%;
+    background-color: #1FA1491A;
+}
+
+.speed1Details ul,
+.speedDetails2 ul,
+.speedDetails3 ul,
+.speedDetails4 ul {
+    list-style: circle;
+    width: 105%;
+    padding: 17px 9px 20px 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.speed1Details ul li,
+.speedDetails2 ul li,
+.speedDetails3 ul li,
+.speedDetails4 ul li {
+    list-style: decimal;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.checkDetainsBtn1 button,
+.checkDetainsBtn2 button,
+.checkDetainsBtn3 button,
+.checkDetainsBtn4 button {
+    margin-top: auto;
+    padding: 14px 20px;
+    background-color: var(--green);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.GetconnectedSection {
+    width: 100%;
+}
+
+.connectedContainer {
+    max-width: 1440px;
+    padding: clamp(15px, 5.7638vw, 83px) clamp(15px, 4.861vw, 70px) 0px;
+    margin: 0 auto;
+}
+
+.connectedContent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(15px, 4.861vw, 70px);
+}
+
+.connectedImageblock img {
+    max-width: 615px;
+    width: 100%;
+    height: auto;
+}
+
+.connectedTextcontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 21px;
+}
+
+.connectedHeading h3 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--black);
+}
+
+.connectedPara p {
+    font-size: 19px;
+    line-height: 140%;
+    letter-spacing: 0.35px;
+    color: var(--black);
+    font-weight: 500;
+}
+
+.connectedButton {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    max-width: 615px;
+}
+
+.checkavlBtn a,
+.ourFibersolnBtn a {
+    padding: 19px 24px 21px 21px;
+    background-color: var(--blue);
+    color: var(--white);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.15px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.streamingSection {
+    width: 100%;
+}
+
+.streamingContainer {
+    max-width: 1440px;
+    padding: clamp(15px, 5.2083vw, 75px) clamp(15px, 4.861vw, 70px) 0px;
+    margin: 0 auto;
+}
+
+.streamingContent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(15px, 4.861vw, 70px);
+}
+
+.streamingImageblock img {
+    max-width: 615px;
+    width: 100%;
+    height: auto;
+}
+
+.streamingTextcontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 17px;
+}
+
+.streamingHeading h3 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--black);
+}
+
+.streamingPara p {
+    font-size: 19px;
+    line-height: 140%;
+    letter-spacing: 0.35px;
+    color: var(--black);
+    font-weight: 500;
+}
+
+.streamingIconText {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.seamlessStreaming,
+.fastDownloading,
+.freeGaming {
+    display: flex;
+    gap: 21px;
+}
+
+.seamlessText p,
+.downloadText p,
+.gamingText p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #272A2B99;
+}
+
+.streamingButton {
+    max-width: 114px;
+}
+
+.streamingButton a {
+    padding: 19px 2px 21px 21px;
+    background-color: var(--blue);
+    color: var(--white);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.15px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.networkSection {
+    width: 100%;
+}
+
+.networkContainer {
+    max-width: 1440px;
+    padding: clamp(10px, 5.277vw, 76px) clamp(15px, 4.861vw, 70px) clamp(15px, 5.4vw, 80px);
+    margin: 0 auto;
+}
+
+.networkContent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(15px, 4.861vw, 70px);
+}
+
+.networkImageblock img {
+    max-width: 615px;
+    width: 100%;
+    height: auto;
+}
+
+.networkTextcontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 21px;
+}
+
+.networkHeading h3 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 115%;
+    letter-spacing: 0%;
+    color: var(--black);
+}
+
+.networkPara p {
+    font-size: 19px;
+    line-height: 125%;
+    letter-spacing: 0.4px;
+    color: var(--black);
+    font-weight: 500;
+}
+
+.networkIconText {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.happyCustomers {
+    display: flex;
+    gap: 15.18px;
+}
+
+.happyCustomers p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.3;
+    color: #444444;
+}
+
+.networkButton {
+    display: flex;
+    gap: 15px;
+}
+
+.protectIqBtn {
+    width: clamp(100px, 13.194vw, 190px);
+}
+
+.experienceIqBtn {
+    width: clamp(150px, 19.861vw, 286px);
+}
+
+.networkButton a {
+    padding: 19px 23px 21px 21px;
+    background-color: var(--blue);
+    color: var(--white);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.15px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.customerReviewSection {
+    width: 100%;
+}
+
+.customerReviewContainer {
+    max-width: 1440px;
+    padding: clamp(15px, 5.4vw, 80px) clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+    background-color: var(--green);
+}
+
+.customerReviewContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+}
+
+.customerThreats,
+.customerRecommend,
+.customerServed {
+    width: clamp(280px, 29.027vw, 418px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 40px 20px 36px;
+    background: #FFFFFF29;
+    border-radius: 20px;
+}
+
+.customerThreatsHeading h4,
+.customerRecommendHeading h4,
+.customerServedHeading h4 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--white);
+    padding-top: 1px;
+}
+
+.customerThreatsPara p,
+.customerRecommendPara p,
+.customerServedPara p {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.4px;
+    text-align: center;
+    color: var(--white);
+
+}
+
+.faqSection {
+    width: 100%;
+}
+
+.faqContainer {
+    max-width: 1440px;
+    padding: clamp(15px, 5.4vw, 80px) clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+}
+
+.faqcontent {
+    display: flex;
+    gap: clamp(15px, 4.861vw, 70px);
+    /* align-items: center; */
+}
+
+.faqImgContent {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, 2.77vw, 40px);
+    max-width: clamp(400px, 42.7083vw, 615px);
+}
+
+.faqImgContenttext {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.faqImgContenttextHead h4 {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0.7px;
+}
+
+.faqImgContenttextpara p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.3px;
+}
+
+.faqImgContenttextBtn {
+    max-width: 113px;
+    background-color: var(--blue);
+    margin-top: 4px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.faqImgContenttextBtn a {
+    padding: 17px 20px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.2px;
+}
+
+.faqFeatimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.faqFeatimg img {
+    max-width: 615px;
+    width: 100%;
+    height: auto;
+}
+
+.faqTextCOntent {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.faqquesAns {
+    display: flex;
+    flex-direction: column;
+}
+
+.Faqitems {
+    border-top: 1px solid var(--grey);
+    border-bottom: 1px solid var(--grey);
+}
+
+.Faqitems summary {
+    display: flex;
+    justify-content: space-between;
+}
+
+.faqQuestion {
+    padding: 21px 0px 13px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.3px;
+}
+
+.faqAns {
+    max-width: 615px;
+    background-color: #F5FBFF;
+    padding: 20px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    letter-spacing: 0.05px;
+}
+
+.faqQuestion3 {
+    padding: 29px 0px 13px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.3px;
+}
+
+.faqbutton {
+    display: flex;
+    align-self: center;
+    background-color: var(--blue);
+    width: 112px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.faqbutton a {
+    padding: 18px 20px 17px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.organisationSection {
+    width: 100%;
+}
+
+.organisationContainer {
+    max-width: 1440px;
+    padding: 0px clamp(15px, 4.861vw, 70px);
+    margin: 0 auto;
+}
+
+.organisationcontent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+}
+
+.organisationDetails {
+    min-width: clamp(300px, 90.277vw, 1300px);
+    min-height: clamp(300px, 24.2361vw, 349px);
+    background-image: url(organisationbgi.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: color;
+    background-color: #0866B2;
+    opacity: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom-left-radius: 100px;
+    border-top-right-radius: 100px;
+}
+
+.organisationHeading {
+    padding: 46px 60px 19px;
+}
+
+.organisationHeading h4 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.organisationPara {
+    max-width: 720px;
+}
+
+.organisationPara p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0.1px;
+    text-align: center;
+}
+
+.organisationCards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 30px 58px;
+    /* position: absolute; */
+    /* top: 46%; */
+    margin-top: -188px;
+    z-index: 99;
+}
+
+.partivalelocation,
+.clantonlocation,
+.wetumpkalocation,
+.rockfordlocation {
+    /* max-width: 272.5px; */
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    background-color: var(--white);
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 4px 14px 0px #0000001F;
+
+}
+
+.locationTitle h5 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: var(--green);
+    padding-top: 27px;
+}
+
+.locationDesc1 {
+    display: flex;
+    gap: 10px;
+    max-width: 169.5px;
+}
+
+.locationDesc1 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 112%;
+    letter-spacing: -0.007px;
+}
+
+.locationBtn a {
+    color: var(--green);
+    display: flex;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 3px;
+    padding-bottom: 27px;
+}
+
+.locationDesc2 {
+    display: flex;
+    gap: 10px;
+    max-width: 159.5px;
+}
+
+.locationDesc2 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 106%;
+    letter-spacing: -0.007px;
+    padding-bottom: 18px;
+}
+
+.locationDesc3 {
+    display: flex;
+    gap: 10px;
+    max-width: 190.5px;
+}
+
+.locationDesc3 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 106%;
+    letter-spacing: -0.007px;
+    padding-bottom: 18px;
+}
+
+.locationDesc4 {
+    display: flex;
+    gap: 10px;
+    /* width: 168.5px; */
+    padding: 0px 52px;
+}
+
+.locationDesc4 p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 106%;
+    letter-spacing: -0.007px;
+    padding-bottom: 18px;
+}
+
+footer {
+    width: 100%;
+}
+
+.footerContainer {
+    max-width: 1440px;
+    padding: 50px 90px 47px;
+    margin: 0 auto;
+    background:
+        linear-gradient(90.18deg, #1FA149 0%, #2E76B0 100%);
+    margin-top: 47px;
+}
+
+.footerContent {
+    display: flex;
+    gap: clamp(30px, 6.25vw, 90px);
+}
+
+.footerheading h4 {
+    color: var(--white);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0.4px;
+}
+
+.footerTextContent {
+    min-width: clamp(500px, 49.722vw, 716px);
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.phonecontent p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 125%;
+    letter-spacing: 0%;
+}
+
+.footerSupport {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footercontact {
+    display: flex;
+    gap: 10px;
+    color: var(--white);
+}
+
+.footercontactSupport {
+    display: flex;
+    gap: 10px;
+    color: var(--white);
+    align-items: center;
+}
+
+.newservicesupport,
+.paymentsupport,
+.techsupport {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.footercontactSupport p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.2px;
+    border-right: 1px solid --white;
+}
+
+.serviceNumber p,
+.paymentNumber p,
+.techNumber p {
+    height: 20px;
+    width: 20px;
+    border: 1px solid var(--white);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.socialLinks {
+    display: flex;
+    gap: 10px;
+    padding-top: 3px;
+}
+
+.footerLinks {
+    display: flex;
+    gap: 96px;
+    padding-top: 30px;
+}
+
+.footerQuickLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.quickLinks a {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0.4px;
+}
+
+.quickrelatedLink a {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.08px;
+}
+
+.quickrelatedLink {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footerLegalLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footerLegalLinks a {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.legalrelatedLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.legalrelatedLinks a {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.2px;
+}
+
+.newservicesupport {
+    padding-right: 2px;
+}
+
+.paymentsupport,
+.techsupport {
+    padding-left: 9px;
+    border-left: 1px solid var(--white);
+}
+
+.editionSection {
+    width: 100%;
+}
+
+.editionContainer {
+    max-width: 1440px;
+    padding: 19px 20px 20px;
+    margin: 0 auto;
+    background-color: var(--bluefooter);
+}
+
+.editioncontent {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.editionTime p,
+.aboutEdition p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.3px;
+    color: var(--white);
+}
+
+.mobileContact {
+    display: none;
+}
+
+@media(max-width:1280px) {
+    .announcementContainer {
+        padding: 0 clamp(10px, 5.46875vw, 70px);
+    }
+
+    .announcementContent ul li a {
+        padding-right: clamp(3px, 1.40625vw, 18px);
+        padding-left: clamp(2px, 1.015625vw, 13px);
+    }
+
+    .headerContainer {
+        padding: 0 clamp(10px, 5.46875vw, 70px);
+    }
+
+    .navItems {
+        gap: 22px;
+    }
+
+    .navItems ul {
+        display: none;
+    }
+
+    .hamburgerIcon {
+        display: block;
+        display: flex;
+        align-items: center;
+    }
+
+    .heroContainer {
+        padding: 0px clamp(20px, 3.77vw, 40px);
+    }
+
+    .heroContent {
+        padding-top: clamp(20px, 3.77vw, 40px);
+        padding-bottom: clamp(20px, 4.6875vw, 60px);
+    }
+
+    .heroTextContent {
+        max-width: clamp(350px, 35.078125vw, 449px);
+    }
+
+    .heroHeading h2 {
+        letter-spacing: -0.2px;
+    }
+
+    .heroformItems .address {
+        max-width: clamp(60px, 10.13046875vw, 129.67px);
+        padding: clamp(2px, 1.015625vw, 13px) clamp(2px, 1.875vw, 24px);
+    }
+
+    .heroformItems .unit {
+        max-width: clamp(60px, 10.13046875vw, 129.67px);
+        padding: clamp(2px, 1.015625vw, 13px) clamp(2px, 1.875vw, 24px);
+    }
+
+    .heroformItems .zipNumber {
+        max-width: clamp(60px, 10.13046875vw, 129.67px);
+        padding: clamp(2px, 1.015625vw, 13px) clamp(2px, 1.875vw, 24px);
+
+    }
+
+    .heroformItems #serchmarket {
+        width: clamp(80px, 15.5859vw, 199.5px);
+        padding: clamp(2px, 1.09375vw, 14px) clamp(2px, 1.5625vw, 20px);
+    }
+
+    .heroformItems .searchBtn {
+        width: clamp(80px, 15.5859vw, 199.5px);
+        padding: clamp(2px, 1.09375vw, 14px) clamp(2px, 1.5625vw, 20px);
+    }
+
+    .offerContent {
+        display: inline-flex;
+        justify-content: flex-start;
+        width: max-content;
+        animation: offerTicker 12s linear infinite;
+        will-change: transform;
+    }
+
+    @keyframes offerTicker {
+        0% {
+            transform: translateX(100%);
+        }
+
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+
+    .serviceContainer {
+        padding: clamp(15px, 3.125vw, 40px);
+    }
+
+    .servicesLinks {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 28px;
+        margin-top: -254.5px;
+    }
+
+    .billPaymentText p,
+    .startServiceText p,
+    .techSupportText p,
+    .commercialPlansText p {
+        padding: 3px 0px 0px 0px;
+    }
+
+    .billPaymentService,
+    .startService,
+    .techSupport,
+    .commercialPlans {
+        gap: 13px;
+    }
+
+    .billPaymentPara,
+    .startServicePara,
+    .techSupportPara,
+    .commercialPlansPara {
+        max-width: 270px;
+        display: block;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 150%;
+        letter-spacing: 0.1px;
+        text-align: center;
+        color: var(--white);
+        padding-bottom: clamp(10px, 7.1875vw, 92px);
+    }
+
+    .billPaymentBtn,
+    .startServiceBtn,
+    .techSupportBtn,
+    .commercialPlansBtn {
+        display: block;
+
+    }
+
+    /* .billPaymentService,.startService,.startService,.commercialPlans{
+    height: 304px;
+  } */
+    .billPaymentService:hover,
+    .startService:hover,
+    .techSupport:hover,
+    .commercialPlans:hover {
+        min-height: unset;
+    }
+
+    .billPaymentBtn,
+    .startServiceBtn,
+    .techSupportBtn,
+    .commercialPlansBtn {
+        position: absolute;
+        right: 0px;
+        bottom: -4px;
+        border: 1px solid var(--white);
+        border-radius: 10px;
+    }
+
+    .billPaymentIcon,
+    .startServiceIcon,
+    .techSupportIcon,
+    .commercialPlansIcon {
+        width: clamp(50px, 6.25vw, 80px);
+        height: clamp(50px, 6.25vw, 80px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: clamp(5px, 3.125vw, 40px);
+    }
+
+    .billPaymentIcon img,
+    .startServiceIcon img,
+    .techSupportIcon img,
+    .commercialPlansIcon img {
+        /* width: clamp(40px,6.25vw,80px); */
+        /* height:clamp(40px,6.25vw,80px);  */
+        /* width: 100%; */
+        padding-top: 3px;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .plansandPriceSection {
+        margin-top: -3px;
+    }
+
+    .plansContainer {
+        padding: clamp(10px, 2.8125vw, 36px) clamp(10px, 3.125vw, 40px) clamp(10px, 3.125vw, 40px);
+    }
+
+    .planscards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .planscards1,
+    .planscards2,
+    .planscards3,
+    .planscards4 {
+        min-height: clamp(200px, 38.828125vw, 497px);
+    }
+
+    .internetSpeed4,
+    .internetSpeed1,
+    .internetSpeed2,
+    .internetSpeed3 {
+        min-width: clamp(100px, 44.140625vw, 565px);
+    }
+
+    .planPrice1,
+    .planPrice2,
+    .plan3Price,
+    .planPrice4 {
+        width: clamp(120px, 10.9375vw, 140px);
+        height: clamp(120px, 10.9375vw, 140px);
+    }
+
+    .speed1Details,
+    .speedDetails2,
+    .speedDetails3,
+    .speedDetails4 {
+        min-width: clamp(100px, 44.140625vw, 565px);
+    }
+
+    .speed1Details ul,
+    .speedDetails2 ul,
+    .speedDetails3 ul,
+    .speedDetails4 ul {
+        width: 96%;
+        padding: 17px 9px 20px 31px
+    }
+
+    .connectedContent {
+        gap: clamp(10px, 3.90625vw, 50px);
+    }
+
+    .connectedContainer {
+        padding: clamp(15px, 3.125vw, 40px) clamp(15px, 3.125vw, 40px) 0px;
+    }
+
+    .connectedImageblock img {
+        width: 575px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .connectedTextcontent {
+        gap: clamp(2px, 1.640625vw, 21px);
+    }
+
+    .connectedButton {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .connectedButton .checkavlBtn {
+        max-width: 155px;
+    }
+
+    .connectedButton .ourFibersolnBtn {
+        max-width: 286px;
+    }
+
+    .checkavlBtn a,
+    .ourFibersolnBtn a {
+        padding: 17px 0px 18px 20px;
+    }
+
+    .streamingContent {
+        gap: clamp(10px, 3.90625vw, 50px);
+    }
+
+    .streamingContainer {
+        padding: clamp(10px, 2.890625vw, 37px) clamp(15px, 3.125vw, 40px) 0px;
+    }
+
+    .streamingImageblock img {
+        width: 575px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .streamingTextcontent {
+        gap: clamp(5px, 1.484375vw, 19px);
+    }
+
+    .streamingIconText {
+        gap: clamp(5px, 1.5625vw, 20px);
+    }
+
+    .streamingButton {
+        max-width: 114px;
+    }
+
+    .streamingButton a {
+        padding: 17px 0px 18px 20px;
+    }
+
+    .networkContent {
+        gap: clamp(10px, 3.90625vw, 50px);
+    }
+
+    .networkContainer {
+        padding: clamp(10px, 2.734375vw, 35px) clamp(15px, 3.125vw, 40px) 0px;
+    }
+
+    .networkImageblock img {
+        width: 575px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .networkTextcontent {
+        gap: clamp(5px, 1.640625vw, 21px);
+    }
+
+    .networkIconText {
+        gap: clamp(5px, 1.5625vw, 20px);
+    }
+
+    .happyCustomers p {
+        line-height: 20px;
+        letter-spacing: 0.3px;
+    }
+
+    .networkButton {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .networkButton a {
+        padding: 17px 0px 18px 20px;
+    }
+
+    .protectIqBtn {
+        width: clamp(160px, 14.84375vw, 190px);
+    }
+
+    .experienceIqBtn {
+        width: clamp(270px, 22.34375vw, 286px);
+    }
+
+    .customerReviewContainer {
+        padding: clamp(15px, 3.125vw, 40px);
+        margin-top: clamp(10px, 2.8125vw, 36px);
+    }
+
+    .customerReviewContent {
+        gap: 37px;
+    }
+
+    .customerThreatsHeading h4,
+    .customerRecommendHeading h4,
+    .customerServedHeading h4 {
+        padding-top: 2px;
+    }
+
+    .faqContainer {
+        padding: clamp(10px, 2.96875vw, 38px) clamp(15px, 3.125vw, 40px);
+    }
+
+    .faqFeatimg {
+        justify-content: flex-start;
+    }
+
+    .faqImgContent {
+        max-width: clamp(400px, 44.921875vw, 575px);
+    }
+
+    .faqcontent {
+        gap: clamp(20px, 3.90625vw, 50px);
+    }
+
+    .faqFeatimg img {
+        max-width: 575px;
+        width: 100%;
+        height: auto;
+    }
+
+    .organisationCards {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: -190px;
+        padding: clamp(5px, 2.34375vw, 30px) 0px;
+        gap: clamp(5px, 2.34375vw, 30px);
+
+    }
+
+    .organisationContainer {
+        padding: 0px clamp(15px, 3.125vw, 40px);
+    }
+
+    .organisationDetails {
+        min-width: clamp(300px, 93.75vw, 1200px);
+        min-height: clamp(300px, 27.265625vw, 349px);
+
+    }
+
+    .organisationHeading {
+        padding: clamp(8px, 3.59375vw, 46px) clamp(10px, 4.6875vw, 60px) clamp(5px, 1.484375vw, 19px);
+    }
+
+    .partivalelocation,
+    .clantonlocation,
+    .wetumpkalocation,
+    .rockfordlocation {
+        min-width: clamp(200px, 41.015625vw, 525px);
+        gap: clamp(5px, 2.65625vw, 34px);
+    }
+
+    .locationTitle h5 {
+        padding-top: clamp(5px, 2.109375vw, 27px);
+    }
+
+    .locationDesc1 {
+        gap: clamp(2px, 0.78125vw);
+    }
+
+    .locationBtn a {
+        padding-bottom: clamp(4px, 2.109375vw, 27px);
+    }
+    /* .locationDesc4 {
+    display: flex;
+    gap: 10px;
+    width: 168.5px;
+    padding: 0px 52px;
+   } */
+
+    .locationDesc2 p,
+    .locationDesc3 p,
+    .locationDesc4 p {
+        padding-bottom: clamp(4px, 1.40625vw, 18px);
+
+    }
+
+    .footerContainer {
+        padding: clamp(10px, 2.96875vw, 38px) clamp(10px, 3.125vw, 40px);
+        margin-top: 8.5px;
+    }
+
+    .footerContent {
+        gap: clamp(10px, 3.125vw, 40px);
+
+    }
+
+    .footerTextContent {
+        min-width: clamp(300px, 55.15625vw, 706px);
+        gap: clamp(5px, 2.03125vw, 26px);
+    }
+
+    .footerLinks {
+        gap: clamp(10px, 7.5vw, 96px);
+        padding-top: clamp(10px, 2.34375vw, 30px);
+    }
+
+    .footerQuickLinks,
+    .footerLegalLinks {
+        gap: clamp(5px, 1.953125vw, 25px);
+    }
+
+    .quickrelatedLink,
+    .legalrelatedLinks {
+        gap: clamp(5px, 1.25vw, 16px);
+    }
+
+    .locationDesc1 p {
+        line-height: 117%;
+    }
+
+    .mobileContact {
+        display: none;
+    }
+
+}
+
+
+@media(max-width:768px) {
+
+    .connectedContent,
+    .streamingContent,
+    .networkContent {
+        grid-template-columns: 1fr;
+    }
+
+    .streamingImageblock {
+        order: -1;
+    }
+
+    .connectedImageblock img,
+    .streamingImageblock img,
+    .networkImageblock img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* .plansandPriceSection{
+    margin-top: 45%;
+  } */
+    .customerReviewContent {
+        flex-direction: column;
+    }
+
+    .customerThreats,
+    .customerRecommend,
+    .customerServed {
+        width: 80%;
+    }
+
+    .faqcontent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .faqImgContent {
+        max-width: 90%;
+    }
+
+    .footerContent {
+        flex-direction: column;
+    }
+
+    .footercontactSupport {
+        /* flex-direction: column; */
+    }
+
+    /* .footerContainer{
+    margin-top: 27%;
+  } */
+    .servicesTextcontent {
+        padding: 47px 60px;
+    }
+
+    .servicesLinks {
+        padding: 0 10px;
+    }
+
+    .planscards {
+        gap: 10px;
+    }
+
+    .mobileContact {
+        display: none;
+    }
+
+}
+
+
+@media(max-width:480px) {
+
+    .announcementContent ul {
+        justify-content: flex-start;
+    }
+
+    .announcementContainer {
+        padding-left: 0px;
+    }
+
+    .announcementContent ul li a {
+        padding-left: clamp(2px, 3.125vw, 15px);
+        padding-right: clamp(2px, 3.125vw, 15px);
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0.3px;
+        text-align: center;
+        padding-bottom: 2px;
+    }
+
+    .headerContainer {
+        padding: 0 clamp(10px, 4.166vw, 20px);
+
+    }
+
+    .heroContainer {
+        background-image:
+            linear-gradient(270deg, rgba(255, 255, 255, 0) 20.63%, rgba(31, 161, 73, 0.9) 72.92%),
+            url("mobileheroimg.jpg");
+        background-repeat: no-repeat;
+        background-position: 0 -4px;
+        background-size: cover;
+        padding: 0 clamp(10px, 4.166vw, 20px) clamp(10px, 3.9583vw, 19px);
+
+    }
+
+    .heroContent {
+        padding-top: clamp(50px, 48.33vw, 232px);
+        padding-bottom: clamp(20px, 4.6875vw, 60px);
+        gap: 27px;
+    }
+
+    .heroHeading {
+        max-width: 335px;
+    }
+
+    .heroHeading h2 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 113%;
+        letter-spacing: -0.08px;
+    }
+
+    .herotext {
+        display: none;
+    }
+
+    .heroFormcontent {
+        margin-top: 6px;
+        width: clamp(250px, 91.66vw, 440px);
+    }
+
+    .heroformItems .address,
+    .heroformItems .unit {
+        max-width: clamp(60px, 26.389583vw, 126.67px);
+        padding: 13px clamp(6px, 4.166vw, 20px);
+    }
+
+    .heroformItems .zipNumber {
+        max-width: clamp(80px, 26.389583vw, 126px);
+        padding: 13px clamp(6px, 4.166vw, 20px);
+    }
+
+    .heroformItems #serchmarket {
+        width: clamp(80px, 40.625vw, 195px);
+        padding: clamp(13px, 1.09375vw, 14px);
+    }
+
+    .heroformItems .searchBtn {
+        width: clamp(80px, 40.625vw, 194px);
+        padding: clamp(13px, 1.09375vw, 14px);
+    }
+
+    .serviceContainer {
+        padding: clamp(15px, 8.5416vw, 41px) clamp(10px, 4.16vw, 20px);
+    }
+
+    .servicesTextcontent {
+        padding: clamp(10px, 5.625vw, 27px)clamp(10px, 4.16vw, 20px) clamp(10px, 4.16vw, 20px);
+        border-bottom-left-radius: 50px;
+        border-top-right-radius: 50px;
+    }
+
+    .servicesHeading h2 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .servicesPara p {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .servicesPara {
+        padding-top: clamp(5px, 2.5vw, 12px);
+    }
+
+    .servicesLinks {
+        margin-top: -295px;
+        row-gap: 8px;
+        column-gap: 8px;
+        padding: 0;
+    }
+
+    .billPaymentService,
+    .startService,
+    .techSupport,
+    .commercialPlans {
+        /* width: 216px; */
+        /* height: 227px; */
+    }
+
+    .billPaymentIcon img,
+    .startServiceIcon img,
+    .techSupportIcon img,
+    .commercialPlansIcon img {
+        height: 60px;
+        width: 60px;
+        margin-top: clamp(5px, 3.33vw, 16px);
+    }
+
+    .billPaymentText p,
+    .startServiceText p,
+    .techSupportText p,
+    .commercialPlansText p {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        padding-top: clamp(5px, 3.9583vw, 19px);
+    }
+
+    .billPaymentPara,
+    .startServicePara,
+    .techSupportPara,
+    .commercialPlansPara {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-align: center;
+        padding: 0px 8px clamp(10px, 8.9583vw, 43px);
+    }
+
+    .plansandPriceSection {
+        margin-top: -1px;
+    }
+
+    .plansContainer {
+        padding: clamp(10px, 9.7916vw, 47px) clamp(10px, 4.166vw, 20px) clamp(10px, 10.4166vw, 50px);
+    }
+
+    .plansContent {
+        gap: clamp(10px, 5.2083vw, 25px);
+    }
+
+    .plansTextContent h2 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .planscards {
+        gap: 10px;
+    }
+
+    .planscards1,
+    .planscards2,
+    .planscards3,
+    .planscards4 {
+        padding: 0px
+    }
+
+    .internetSpeed1 p,
+    .internetSpeed2 p,
+    .internetSpeed3 p,
+    .internetSpeed4 p {
+        padding: clamp(10px, 6.0416vw, 29px) clamp(10px, 6.4583vw, 31px);
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 115%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .planPrice1,
+    .planPrice2,
+    .plan3Price,
+    .planPrice4 {
+        top: 63%;
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        gap: 4px;
+    }
+
+    .planPricerate1 h3,
+    .plan2Pricerate h3,
+    .planPricerate3 h3,
+    .plan4Pricerate h3 {
+        font-weight: 700;
+        font-size: 22px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+
+    }
+
+    .planDuration1 p,
+    .plan2Duration p,
+    .planDuration3 p,
+    .planDuration4 p {
+        font-weight: 400;
+        font-size: 15.71px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+
+    }
+
+    .planCard1summary,
+    .plan2Cardsummary,
+    .planCard3summary,
+    .planCards4ummary {
+        display: none;
+    }
+
+    .checkDetainsBtn1,
+    .checkDetainsBtn2,
+    .checkDetainsBtn3,
+    .checkDetainsBtn4 {
+        padding: 32% 0px clamp(10px, 4.166vw, 20px) 0px;
+    }
+
+    .connectedContainer {
+        padding: clamp(20px, 10.416vw, 50px) clamp(10px, 4.166vw, 20px) 0px;
+    }
+
+    .connectedImageblock img,
+    .streamingImageblock img,
+    .networkImageblock img {
+        max-width: 440px;
+        width: 100%;
+        height: auto;
+    }
+
+    .connectedContent {
+        gap: clamp(10px, 5.2083vw, 25px);
+    }
+
+    .connectedHeading h3 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .connectedTextcontent {
+        gap: 13px;
+    }
+
+    .connectedPara p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 122%;
+        letter-spacing: -0.001px;
+    }
+
+    .checkavlBtn a,
+    .ourFibersolnBtn a {
+        padding: clamp(10px, 4.166vw, 20px) 0px clamp(8px, 3.125vw, 15px) clamp(10px, 4.166vw, 20px);
+    }
+
+    .connectedButton {
+        gap: 8px;
+    }
+
+    .streamingContainer {
+        padding: clamp(20px, 10.416vw, 50px) clamp(10px, 4.166vw, 20px) 0px;
+    }
+
+    .streamingContent {
+        gap: clamp(10px, 5.2083vw, 25px);
+    }
+
+    .streamingHeading h3 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .streamingTextcontent {
+        gap: 11px;
+    }
+
+    .streamingPara p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 131%;
+        letter-spacing: 0.32px;
+    }
+
+    .seamlessText p,
+    .downloadText p,
+    .gamingText p {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0%;
+    }
+
+    .seamlessStreaming,
+    .fastDownloading,
+    .freeGaming {
+        gap: clamp(10px, 4.7916vw, 23px);
+        margin-top: 5px;
+    }
+
+    .streamingIconText {
+        gap: 5px;
+    }
+
+    .streamingButton a {
+        padding: clamp(10px, 3.9583vw, 19px) 0px clamp(7px, 2.916vw, 14px) clamp(10px, 4.166vw, 20px);
+        margin-top: 3px;
+    }
+
+    .networkContainer {
+        padding: clamp(15px, 10.625vw, 51px) clamp(10px, 4.166vw, 20px) 0px;
+    }
+
+    .networkContent {
+        gap: clamp(10px, 5.625vw, 27px);
+    }
+
+    .networkHeading h3 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 109%;
+        letter-spacing: 0%;
+    }
+
+    .networkTextcontent {
+        gap: 13px;
+    }
+
+    .networkPara p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 131%;
+        letter-spacing: 0.32px;
+        margin-top: -1px;
+    }
+
+    .protectIqBtn {
+        width: clamp(150px, 39.583vw, 190px);
+    }
+
+    .experienceIqBtn {
+        width: clamp(150px, 59.583vw, 286px);
+    }
+
+    .networkButton a {
+        padding: clamp(10px, 4.375vw, 21px) 0px 12px clamp(10px, 4.166vw, 20px);
+    }
+
+    .networkButton {
+        gap: 10px;
+    }
+
+    .customerReviewContainer {
+        margin-top: clamp(10px, 10.833vw, 52px);
+        padding: clamp(10px, 10.416vw, 50px) clamp(7px, 4.166vw, 20px);
+    }
+
+    .customerReviewContent {
+        gap: clamp(10px, 5vw, 24px);
+    }
+
+    .customerThreats,
+    .customerRecommend,
+    .customerServed {
+        width: clamp(200px, 91.66vw, 440px);
+    }
+
+    .customerThreatsHeading h4,
+    .customerRecommendHeading h4,
+    .customerServedHeading h4 {
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .faqContainer {
+        padding: clamp(10px, 10vw, 48px) clamp(7px, 4.166vw, 20px) 0px;
+    }
+
+    .faqcontent {
+        gap: clamp(10px, 6.25vw, 30px);
+    }
+
+    .faqImgContent {
+        max-width: clamp(200px, 91.66vw, 440px);
+        gap: clamp(10px, 7.7083vw, 37px);
+    }
+
+    .faqImgContenttext {
+        align-items: center;
+        gap: clamp(10px, 4.583vw, 22px);
+    }
+
+    .faqImgContenttextHead h4 {
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0.5px;
+        text-align: center;
+    }
+
+    .faqImgContenttextpara {
+        max-width: clamp(100px, 65.025vw, 312.12px);
+    }
+
+    .faqImgContenttextpara p {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .faqQuestion {
+        padding: clamp(8px, 3.33vw, 16px) 0px clamp(10px, 3.75vw, 18px);
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0.24px;
+    }
+
+    .faqAns {
+        max-width: 440px;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 140%;
+        letter-spacing: 0%;
+        padding: clamp(10px, 3.4375vw, 16.5px) clamp(10px, 4.166vw, 20px);
+    }
+
+    .faqQuestion3 {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0.3px;
+        padding: clamp(10px, 8.125vw, 39px) 0px clamp(10px, 4.27083vw, 20.5px);
+    }
+
+    .faqTextCOntent {
+        gap: clamp(10px, 6.0416vw, 29px);
+    }
+
+    .faqbutton a {
+        padding: clamp(9px, 3.75vw, 18px) clamp(10px, 4.166vw, 20px) clamp(8px, 2.916vw, 14px);
+    }
+
+    .organisationContainer {
+        padding: clamp(10px, 10.416vw, 50px) clamp(10px, 4.166vw, 20px) 11px;
+    }
+
+    .organisationDetails {
+        width: clamp(200px, 91.66vw, 440px);
+        height: clamp(150px, 70.2083vw, 337px);
+    }
+
+    .organisationHeading h4 {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .organisationHeading {
+        padding: clamp(10px, 5.625vw, 27px) clamp(10px, 12.5vw, 60px) clamp(10px, 4.5833vw, 22px);
+    }
+
+    .organisationPara p {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+
+    .organisationPara {
+        max-width: clamp(200px, 83.33vw, 400px);
+    }
+
+    .organisationCards {
+        margin-top: -188px;
+        padding: clamp(10px, 6.25vw, 30px) 0px;
+    }
+
+    .locationTitle h5 {
+        padding-top: clamp(10px, 4.7916vw, 23px);
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .partivalelocation,
+    .clantonlocation,
+    .wetumpkalocation,
+    .rockfordlocation {
+        gap: clamp(10px, 5.2083vw, 25px);
+        width: clamp(90px, 44.5833vw, 214px);
+
+    }
+
+    .locationDesc1 {
+        justify-content: flex-start;
+        max-width: clamp(100px, 40vw, 192px);
+        padding-right: clamp(5px, 2.2916vw, 11px);
+    }
+
+    .locationDesc2 {
+        justify-content: flex-start;
+        max-width: clamp(100px, 40vw, 192px);
+        padding: clamp(5px, 2.2916vw, 11px) clamp(5px, 2.2916vw, 11px) 0px 0px;
+    }
+
+    .locationDesc3 {
+        padding: clamp(5px, 2.2916vw, 11px) clamp(5px, 2.2916vw, 11px) 0px 0px;
+    }
+
+    .locationDesc4 {
+        padding: clamp(5px, 2.2916vw, 11px) clamp(5px, 4.166vw, 20px) 0px clamp(5px, 2.083vw, 10px);
+    }
+
+    .locationDesc1 p {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 107%;
+        letter-spacing: 0%;
+    }
+
+    .locationDesc2 p,
+    .locationDesc3 p,
+    .locationDesc4 p {
+        padding-bottom: 5px;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+
+    }
+
+    .locationBtn a {
+        padding-bottom: clamp(7px, 4.5833vw, 22px);
+    }
+
+    .footerContainer {
+        padding: clamp(10px, 10.416vw, 50px) clamp(5px, 4.166vw, 20px) clamp(20px, 12.9166vw, 62px);
+    }
+
+    .footerheading h4 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .phonecontent p {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .footercontactSupport {
+        flex-wrap: wrap;
+    }
+
+    .supportheading {
+        width: 100%;
+    }
+
+    .footercontactSupport p {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+    }
+
+    .footercontact {
+        align-items: center;
+    }
+
+    .footerLinks {
+        flex-direction: column;
+        padding-top: clamp(10px, 5vw, 24px);
+        gap: clamp(15px, 6.875vw, 33px);
+    }
+
+    .footerTextContent {
+        gap: 15px;
+    }
+
+    .footerSupport {
+        gap: 11px;
+    }
+
+    .serviceNumber p,
+    .paymentNumber p,
+    .techNumber p {
+        height: 18px;
+        width: 18px;
+    }
+
+    .newservicesupport {
+        padding-right: 1px;
+        padding-top: 2px;
+    }
+
+    .paymentsupport,
+    .techsupport {
+        padding: 4px 0px 0px 5px;
+    }
+
+    .socialLinks {
+        padding-top: 4px;
+    }
+
+    .quickLinks a {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 27px;
+        letter-spacing: 0%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .quickrelatedLink a {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 25px;
+        letter-spacing: 0%;
+    }
+
+    .footerLegalLinks a {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 27px;
+        letter-spacing: 0.2px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .legalrelatedLinks a {
+        display: none;
+    }
+
+    .mobileContact {
+        display: block;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 27px;
+        letter-spacing: 0.3px;
+        color: var(--white);
+        padding-top: 14px;
+    }
+
+    .mobileContact p {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .footerQuickLinks,
+    .footerLegalLinks {
+        gap: 11px;
+    }
+
+    .quickrelatedLink,
+    .legalrelatedLinks {
+        gap: 0px;
+    }
+
+    .quickLinks a::after,
+    .footerLegalLinks a::after,
+    .mobileContact p::after {
+        content: "+";
+        font-weight: 400;
+        color: var(--white);
+    }
+}
+
+@media(max-width:400px) {
+    .organisationCards {
+        grid-template-columns: 1fr;
+    }
+}
